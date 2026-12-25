@@ -1,0 +1,1001 @@
+order_id,order_date,customer_id,product_name,category,region,quantity,unit_price,discount,status
+1,2025-08-04,18,Desk,Furniture,West,3,250.00,75.00,Completed
+2,2025-05-25,65,Bed Frame,Furniture,East,3,350.00,0.00,Completed
+3,2025-07-15,112,Cookware Set,Home and Kitchen,South,3,110.00,0.00,Completed
+4,2025-01-24,9,Jacket,Clothing,East,2,90.00,0.00,Completed
+5,2025-10-18,56,Laptop,Electronics,South,2,800.00,240.00,Completed
+6,2025-04-14,103,Backpack,Sports and Outdoors,North,2,45.00,4.50,Completed
+7,2025-02-27,150,Shirt,Clothing,West,5,30.00,7.50,Completed
+8,2025-06-11,47,Mouse,Electronics,North,5,25.00,0.00,Completed
+9,2025-11-29,94,Water Bottle,Sports and Outdoors,West,5,20.00,20.00,Completed
+10,2025-10-01,141,Mouse,Electronics,East,5,25.00,0.00,Completed
+11,2025-12-27,38,Water Bottle,Sports and Outdoors,West,5,20.00,5.00,Completed
+12,2025-03-18,85,Jeans,Clothing,East,4,50.00,10.00,Completed
+13,2025-10-02,132,Bed Frame,Furniture,South,5,350.00,0.00,Completed
+14,2025-06-16,29,Laptop,Electronics,East,5,800.00,0.00,Completed
+15,2025-02-27,76,Keyboard,Electronics,South,5,45.00,22.50,Cancelled
+16,2025-07-16,123,Laptop,Electronics,North,4,800.00,0.00,Completed
+17,2025-02-21,20,Backpack,Sports and Outdoors,South,4,45.00,0.00,Completed
+18,2025-05-27,67,Bed Frame,Furniture,North,4,350.00,210.00,Cancelled
+19,2025-12-09,114,Desk,Furniture,West,5,250.00,0.00,Completed
+20,2025-08-12,11,Backpack,Sports and Outdoors,North,3,45.00,13.50,Completed
+21,2025-11-15,58,Laptop,Electronics,West,3,800.00,480.00,Completed
+22,2025-12-15,105,Bookshelf,Furniture,East,4,150.00,0.00,Completed
+23,2025-09-01,2,Shirt,Clothing,West,5,30.00,0.00,Completed
+24,2025-05-22,49,Dinnerware Set,Home and Kitchen,East,5,55.00,41.25,Completed
+25,2025-05-28,96,Cookware Set,Home and Kitchen,South,3,110.00,0.00,Completed
+26,2025-06-01,143,Dinnerware Set,Home and Kitchen,North,3,55.00,8.25,Completed
+27,2025-07-01,40,Desk,Furniture,South,5,250.00,62.50,Completed
+28,2025-11-01,87,Shirt,Clothing,North,5,30.00,15.00,Completed
+29,2025-06-03,134,Keyboard,Electronics,West,4,45.00,0.00,Completed
+30,2025-08-17,31,Bed Frame,Furniture,North,4,350.00,0.00,Completed
+31,2025-01-03,78,Dumbbell Set,Sports and Outdoors,West,4,80.00,48.00,Completed
+32,2025-02-07,125,Water Bottle,Sports and Outdoors,East,5,20.00,,Completed
+33,2025-04-22,22,Desk,Furniture,West,1,250.00,12.50,Completed
+34,2025-05-15,69,Backpack,Sports and Outdoors,East,3,45.00,0.00,Completed
+35,2025-03-16,116,Chair,Furniture,South,1,120.00,0.00,Completed
+36,2025-11-28,13,Jacket,Clothing,East,3,90.00,0.00,Completed
+37,2025-03-07,60,Chair,Furniture,South,5,120.00,0.00,Completed
+38,2025-12-12,107,Cookware Set,Home and Kitchen,North,5,110.00,0.00,Completed
+39,2025-01-17,4,Bed Frame,Furniture,South,3,350.00,0.00,Completed
+40,2025-10-15,51,Yoga Mat,Sports and Outdoors,North,1,30.00,0.00,Completed
+41,2025-11-06,98,Backpack,Sports and Outdoors,West,2,45.00,9.00,Completed
+42,2025-08-16,145,Yoga Mat,Sports and Outdoors,East,5,30.00,30.00,Completed
+43,2025-07-30,42,Jacket,Clothing,West,3,90.00,0.00,Completed
+44,2025-12-04,89,Mouse,Electronics,East,5,25.00,,Completed
+45,2025-07-18,136,Dinnerware Set,Home and Kitchen,South,3,55.00,0.00,Completed
+46,2025-08-17,33,Dumbbell Set,Sports and Outdoors,East,2,80.00,8.00,Completed
+47,2025-02-23,80,Monitor,Electronics,South,2,220.00,66.00,Completed
+48,2025-07-29,127,Coffee Maker,Home and Kitchen,North,2,85.00,34.00,Cancelled
+49,2025-05-03,24,Chair,Furniture,South,2,120.00,0.00,Completed
+50,2025-12-02,71,Desk,Furniture,North,3,250.00,37.50,Completed
+51,2025-01-18,118,Dinnerware Set,Home and Kitchen,West,5,55.00,13.75,Completed
+52,2025-10-31,15,Jeans,Clothing,North,5,50.00,12.50,Cancelled
+53,2025-06-26,62,Dinnerware Set,Home and Kitchen,West,4,55.00,33.00,Completed
+54,2025-05-27,109,Blender,Home and Kitchen,East,1,65.00,13.00,Completed
+55,2025-10-15,6,Coffee Maker,Home and Kitchen,West,5,85.00,0.00,Cancelled
+56,2025-10-20,53,Chair,Furniture,East,4,120.00,0.00,Completed
+57,2025-09-20,100,Keyboard,Electronics,South,5,45.00,0.00,Completed
+58,2025-01-08,147,Sneakers,Clothing,North,2,75.00,,Completed
+59,2025-01-20,44,Desk,Furniture,South,1,250.00,0.00,Completed
+60,2025-12-05,91,Bookshelf,Furniture,North,4,150.00,120.00,Completed
+61,2025-06-04,138,Blender,Home and Kitchen,West,4,65.00,52.00,Cancelled
+62,2025-12-11,35,Coffee Maker,Home and Kitchen,North,4,85.00,0.00,Cancelled
+63,2025-06-03,82,Blender,Home and Kitchen,West,5,65.00,0.00,Completed
+64,2025-03-24,129,Sneakers,Clothing,East,2,75.00,,Completed
+65,2025-11-23,26,Cookware Set,Home and Kitchen,West,5,110.00,0.00,Cancelled
+66,2025-04-10,73,Monitor,Electronics,East,5,220.00,0.00,Completed
+67,2025-09-14,120,Jeans,Clothing,South,2,50.00,0.00,Completed
+68,2025-03-22,17,Shirt,Clothing,East,4,30.00,0.00,Completed
+69,2025-08-25,64,Jacket,Clothing,South,4,90.00,0.00,Completed
+70,2025-02-26,111,Monitor,Electronics,North,1,220.00,11.00,Completed
+71,2025-10-09,8,Dumbbell Set,Sports and Outdoors,South,1,80.00,,Completed
+72,2025-11-17,55,Water Bottle,Sports and Outdoors,North,4,20.00,12.00,Completed
+73,2025-11-05,102,Mouse,Electronics,West,5,25.00,6.25,Completed
+74,2025-10-19,149,Jacket,Clothing,East,3,90.00,0.00,Completed
+75,2025-04-15,46,Laptop,Electronics,West,1,800.00,0.00,Completed
+76,2025-03-05,93,Keyboard,Electronics,East,2,45.00,9.00,Completed
+77,2025-10-17,140,Blender,Home and Kitchen,South,4,65.00,26.00,Completed
+78,2025-12-04,37,Jeans,Clothing,East,2,50.00,5.00,Completed
+79,2025-11-12,84,Sneakers,Clothing,South,1,75.00,11.25,Completed
+80,2025-10-16,131,Chair,Furniture,North,3,120.00,0.00,Completed
+81,2025-11-27,28,Coffee Maker,Home and Kitchen,South,1,85.00,0.00,Completed
+82,2025-08-26,75,Blender,Home and Kitchen,North,2,65.00,0.00,Completed
+83,2025-10-02,122,Coffee Maker,Home and Kitchen,West,2,85.00,34.00,Completed
+84,2025-06-18,19,Desk,Furniture,North,3,250.00,37.50,Completed
+85,2025-02-20,66,Monitor,Electronics,West,2,220.00,,Completed
+86,2025-01-12,113,Dumbbell Set,Sports and Outdoors,East,4,80.00,,Completed
+87,2025-04-17,10,Monitor,Electronics,West,4,220.00,44.00,Completed
+88,2025-11-27,57,Bookshelf,Furniture,East,5,150.00,0.00,Completed
+89,2025-11-30,104,Chair,Furniture,South,2,120.00,48.00,Completed
+90,2025-11-06,1,Mouse,Electronics,East,1,25.00,3.75,Completed
+91,2025-10-30,48,Monitor,Electronics,South,1,220.00,11.00,Cancelled
+92,2025-05-19,95,Jeans,Clothing,North,4,50.00,0.00,Completed
+93,2025-12-23,142,Bed Frame,Furniture,West,1,350.00,,Completed
+94,2025-08-30,39,Shirt,Clothing,North,1,30.00,3.00,Completed
+95,2025-04-23,86,Jacket,Clothing,West,5,90.00,90.00,Completed
+96,2025-07-11,133,Blender,Home and Kitchen,East,4,65.00,0.00,Completed
+97,2025-05-21,30,Bookshelf,Furniture,West,4,150.00,0.00,Completed
+98,2025-08-15,77,Sneakers,Clothing,East,5,75.00,56.25,Completed
+99,2025-02-07,124,Jeans,Clothing,South,5,50.00,0.00,Cancelled
+100,2025-10-21,21,Bookshelf,Furniture,East,2,150.00,15.00,Completed
+101,2025-05-10,68,Laptop,Electronics,South,4,800.00,0.00,Cancelled
+102,2025-09-23,115,Bookshelf,Furniture,North,2,150.00,,Completed
+103,2025-11-13,12,Blender,Home and Kitchen,South,4,65.00,0.00,Completed
+104,2025-02-08,59,Bed Frame,Furniture,North,1,350.00,35.00,Completed
+105,2025-02-15,106,Jeans,Clothing,West,2,50.00,0.00,Cancelled
+106,2025-03-01,3,Water Bottle,Sports and Outdoors,North,5,20.00,20.00,Completed
+107,2025-10-06,50,Desk,Furniture,West,2,250.00,100.00,Completed
+108,2025-01-22,97,Chair,Furniture,East,2,120.00,0.00,Completed
+109,2025-07-05,144,Backpack,Sports and Outdoors,South,3,45.00,,Completed
+110,2025-10-17,41,Dinnerware Set,Home and Kitchen,East,2,55.00,22.00,Completed
+111,2025-09-26,88,Jeans,Clothing,South,3,50.00,0.00,Completed
+112,2025-01-04,135,Sneakers,Clothing,North,1,75.00,0.00,Completed
+113,2025-03-04,32,Mouse,Electronics,South,2,25.00,0.00,Completed
+114,2025-12-14,79,Bookshelf,Furniture,North,4,150.00,0.00,Cancelled
+115,2025-04-05,126,Yoga Mat,Sports and Outdoors,West,4,30.00,0.00,Completed
+116,2025-09-06,23,Keyboard,Electronics,North,5,45.00,11.25,Completed
+117,2025-03-14,70,Laptop,Electronics,West,1,800.00,0.00,Completed
+118,2025-07-13,117,Cookware Set,Home and Kitchen,East,1,110.00,0.00,Cancelled
+119,2025-07-29,14,Monitor,Electronics,West,3,220.00,0.00,Completed
+120,2025-09-17,61,Yoga Mat,Sports and Outdoors,East,3,30.00,0.00,Completed
+121,2025-09-25,108,Coffee Maker,Home and Kitchen,South,5,85.00,0.00,Completed
+122,2025-12-24,5,Laptop,Electronics,East,3,800.00,0.00,Cancelled
+123,2025-06-14,52,Backpack,Sports and Outdoors,South,4,45.00,,Completed
+124,2025-11-07,99,Mouse,Electronics,North,2,25.00,10.00,Completed
+125,2025-09-23,146,Monitor,Electronics,West,5,220.00,0.00,Completed
+126,2025-02-02,43,Dumbbell Set,Sports and Outdoors,North,4,80.00,32.00,Completed
+127,2025-08-20,90,Water Bottle,Sports and Outdoors,West,3,20.00,6.00,Completed
+128,2025-01-12,137,Coffee Maker,Home and Kitchen,East,2,85.00,25.50,Completed
+129,2025-07-30,34,Shirt,Clothing,West,1,30.00,0.00,Completed
+130,2025-12-22,81,Jeans,Clothing,East,3,50.00,0.00,Completed
+131,2025-08-06,128,Dinnerware Set,Home and Kitchen,South,5,55.00,0.00,Cancelled
+132,2025-03-02,25,Cookware Set,Home and Kitchen,East,2,110.00,0.00,Completed
+133,2025-08-10,72,Dinnerware Set,Home and Kitchen,South,3,55.00,0.00,Cancelled
+134,2025-12-21,119,Chair,Furniture,North,5,120.00,0.00,Completed
+135,2025-05-06,16,Keyboard,Electronics,South,3,45.00,6.75,Completed
+136,2025-07-06,63,Shirt,Clothing,North,4,30.00,0.00,Completed
+137,2025-12-03,110,Keyboard,Electronics,West,3,45.00,0.00,Cancelled
+138,2025-06-05,7,Monitor,Electronics,North,3,220.00,0.00,Completed
+139,2025-12-18,54,Dumbbell Set,Sports and Outdoors,West,3,80.00,24.00,Completed
+140,2025-08-28,101,Backpack,Sports and Outdoors,East,3,45.00,0.00,Completed
+141,2025-03-18,148,Blender,Home and Kitchen,South,4,65.00,,Completed
+142,2025-07-28,45,Jacket,Clothing,East,2,90.00,0.00,Completed
+143,2025-09-16,92,Yoga Mat,Sports and Outdoors,South,5,30.00,22.50,Completed
+144,2025-06-14,139,Bed Frame,Furniture,North,5,350.00,350.00,Completed
+145,2025-04-08,36,Jeans,Clothing,South,3,50.00,0.00,Completed
+146,2025-02-14,83,Monitor,Electronics,North,5,220.00,110.00,Completed
+147,2025-12-04,130,Jeans,Clothing,West,5,50.00,25.00,Completed
+148,2025-11-09,27,Yoga Mat,Sports and Outdoors,North,4,30.00,0.00,Completed
+149,2025-11-30,74,Bookshelf,Furniture,West,3,150.00,0.00,Completed
+150,2025-11-10,121,Sneakers,Clothing,East,1,75.00,0.00,Cancelled
+151,2025-10-21,18,Desk,Furniture,West,1,250.00,0.00,Completed
+152,2025-08-22,65,Sneakers,Clothing,East,3,75.00,0.00,Completed
+153,2025-10-19,112,Mouse,Electronics,South,5,25.00,0.00,Completed
+154,2025-11-21,9,Backpack,Sports and Outdoors,East,4,45.00,0.00,Completed
+155,2025-12-29,56,Shirt,Clothing,South,1,30.00,0.00,Completed
+156,2025-01-18,103,Coffee Maker,Home and Kitchen,North,4,85.00,17.00,Completed
+157,2025-10-08,150,Blender,Home and Kitchen,West,3,65.00,0.00,Completed
+158,2025-12-02,47,Dumbbell Set,Sports and Outdoors,North,4,80.00,0.00,Cancelled
+159,2025-07-28,94,Monitor,Electronics,West,4,220.00,0.00,Completed
+160,2025-01-29,141,Chair,Furniture,East,2,120.00,0.00,Completed
+161,2025-02-19,38,Coffee Maker,Home and Kitchen,West,4,85.00,51.00,Completed
+162,2025-10-27,85,Yoga Mat,Sports and Outdoors,East,3,30.00,0.00,Completed
+163,2025-04-04,132,Keyboard,Electronics,South,4,45.00,9.00,Completed
+164,2025-11-02,29,Dumbbell Set,Sports and Outdoors,East,1,80.00,8.00,Completed
+165,2025-03-02,76,Monitor,Electronics,South,4,220.00,0.00,Completed
+166,2025-11-23,123,Dumbbell Set,Sports and Outdoors,North,1,80.00,8.00,Completed
+167,2025-12-27,20,Dinnerware Set,Home and Kitchen,South,5,55.00,0.00,Completed
+168,2025-05-06,67,Keyboard,Electronics,North,2,45.00,0.00,Cancelled
+169,2025-07-13,114,Chair,Furniture,West,5,120.00,90.00,Completed
+170,2025-07-22,11,Mouse,Electronics,North,5,25.00,0.00,Completed
+171,2025-03-19,58,Water Bottle,Sports and Outdoors,West,2,20.00,4.00,Completed
+172,2025-10-17,105,Desk,Furniture,East,4,250.00,200.00,Completed
+173,2025-03-14,2,Dinnerware Set,Home and Kitchen,West,5,55.00,0.00,Completed
+174,2025-07-20,49,Blender,Home and Kitchen,East,5,65.00,,Cancelled
+175,2025-05-17,96,Coffee Maker,Home and Kitchen,South,3,85.00,0.00,Cancelled
+176,2025-09-22,143,Yoga Mat,Sports and Outdoors,North,5,30.00,7.50,Completed
+177,2025-09-07,40,Bookshelf,Furniture,South,4,150.00,0.00,Completed
+178,2025-05-01,87,Monitor,Electronics,North,4,220.00,88.00,Completed
+179,2025-07-05,134,Desk,Furniture,West,3,250.00,150.00,Completed
+180,2025-11-13,31,Coffee Maker,Home and Kitchen,North,1,85.00,,Completed
+181,2025-05-13,78,Shirt,Clothing,West,3,30.00,0.00,Completed
+182,2025-03-13,125,Coffee Maker,Home and Kitchen,East,3,85.00,0.00,Completed
+183,2025-08-05,22,Yoga Mat,Sports and Outdoors,West,1,30.00,4.50,Completed
+184,2025-01-23,69,Dinnerware Set,Home and Kitchen,East,5,55.00,0.00,Completed
+185,2025-10-28,116,Mouse,Electronics,South,5,25.00,0.00,Completed
+186,2025-10-25,13,Bed Frame,Furniture,East,1,350.00,35.00,Completed
+187,2025-06-21,60,Cookware Set,Home and Kitchen,South,3,110.00,0.00,Completed
+188,2025-12-28,107,Laptop,Electronics,North,4,800.00,0.00,Completed
+189,2025-03-08,4,Backpack,Sports and Outdoors,South,4,45.00,27.00,Completed
+190,2025-07-17,51,Water Bottle,Sports and Outdoors,North,4,20.00,0.00,Completed
+191,2025-03-24,98,Dumbbell Set,Sports and Outdoors,West,4,80.00,64.00,Completed
+192,2025-10-02,145,Dinnerware Set,Home and Kitchen,East,1,55.00,0.00,Cancelled
+193,2025-12-20,42,Desk,Furniture,West,2,250.00,100.00,Completed
+194,2025-10-08,89,Keyboard,Electronics,East,3,45.00,,Completed
+195,2025-01-08,136,Blender,Home and Kitchen,South,3,65.00,9.75,Completed
+196,2025-01-10,33,Keyboard,Electronics,East,1,45.00,0.00,Completed
+197,2025-10-20,80,Yoga Mat,Sports and Outdoors,South,3,30.00,,Completed
+198,2025-10-11,127,Cookware Set,Home and Kitchen,North,5,110.00,0.00,Completed
+199,2025-10-07,24,Monitor,Electronics,South,2,220.00,0.00,Completed
+200,2025-12-31,71,Bed Frame,Furniture,North,5,350.00,350.00,Completed
+201,2025-11-24,118,Dumbbell Set,Sports and Outdoors,West,5,80.00,0.00,Completed
+202,2025-12-16,15,Sneakers,Clothing,North,3,75.00,22.50,Completed
+203,2025-06-18,62,Cookware Set,Home and Kitchen,West,5,110.00,0.00,Completed
+204,2025-02-08,109,Jacket,Clothing,East,1,90.00,13.50,Completed
+205,2025-01-13,6,Shirt,Clothing,West,3,30.00,0.00,Completed
+206,2025-07-01,53,Coffee Maker,Home and Kitchen,East,2,85.00,8.50,Completed
+207,2025-04-02,100,Chair,Furniture,South,3,120.00,,Cancelled
+208,2025-01-09,147,Jeans,Clothing,North,5,50.00,25.00,Completed
+209,2025-08-07,44,Bed Frame,Furniture,South,1,350.00,0.00,Completed
+210,2025-10-05,91,Backpack,Sports and Outdoors,North,1,45.00,2.25,Completed
+211,2025-10-17,138,Yoga Mat,Sports and Outdoors,West,1,30.00,0.00,Cancelled
+212,2025-08-23,35,Keyboard,Electronics,North,3,45.00,0.00,Completed
+213,2025-08-26,82,Shirt,Clothing,West,5,30.00,,Completed
+214,2025-09-26,129,Dinnerware Set,Home and Kitchen,East,1,55.00,0.00,Completed
+215,2025-09-11,26,Jeans,Clothing,West,3,50.00,0.00,Completed
+216,2025-06-06,73,Bed Frame,Furniture,East,4,350.00,0.00,Completed
+217,2025-08-01,120,Jeans,Clothing,South,5,50.00,0.00,Cancelled
+218,2025-09-03,17,Blender,Home and Kitchen,East,3,65.00,,Completed
+219,2025-10-10,64,Jacket,Clothing,South,5,90.00,0.00,Completed
+220,2025-09-14,111,Cookware Set,Home and Kitchen,North,4,110.00,88.00,Completed
+221,2025-02-02,8,Bed Frame,Furniture,South,1,350.00,0.00,Completed
+222,2025-01-09,55,Mouse,Electronics,North,4,25.00,10.00,Completed
+223,2025-11-04,102,Dinnerware Set,Home and Kitchen,West,3,55.00,0.00,Cancelled
+224,2025-01-13,149,Yoga Mat,Sports and Outdoors,East,2,30.00,9.00,Completed
+225,2025-01-24,46,Keyboard,Electronics,West,4,45.00,0.00,Completed
+226,2025-11-07,93,Blender,Home and Kitchen,East,4,65.00,39.00,Completed
+227,2025-04-22,140,Jacket,Clothing,South,4,90.00,18.00,Cancelled
+228,2025-05-25,37,Water Bottle,Sports and Outdoors,East,4,20.00,0.00,Completed
+229,2025-11-17,84,Jeans,Clothing,South,3,50.00,30.00,Completed
+230,2025-05-15,131,Blender,Home and Kitchen,North,5,65.00,16.25,Completed
+231,2025-11-02,28,Coffee Maker,Home and Kitchen,South,3,85.00,0.00,Completed
+232,2025-12-25,75,Yoga Mat,Sports and Outdoors,North,4,30.00,0.00,Completed
+233,2025-07-07,122,Keyboard,Electronics,West,4,45.00,0.00,Completed
+234,2025-07-27,19,Jeans,Clothing,North,2,50.00,0.00,Completed
+235,2025-07-30,66,Sneakers,Clothing,West,5,75.00,0.00,Cancelled
+236,2025-01-21,113,Jeans,Clothing,East,1,50.00,0.00,Completed
+237,2025-02-13,10,Bed Frame,Furniture,West,2,350.00,0.00,Cancelled
+238,2025-10-15,57,Keyboard,Electronics,East,3,45.00,0.00,Completed
+239,2025-07-22,104,Yoga Mat,Sports and Outdoors,South,5,30.00,22.50,Completed
+240,2025-10-21,1,Bed Frame,Furniture,East,4,350.00,0.00,Completed
+241,2025-11-23,48,Mouse,Electronics,South,2,25.00,0.00,Completed
+242,2025-12-11,95,Bed Frame,Furniture,North,5,350.00,0.00,Completed
+243,2025-04-04,142,Desk,Furniture,West,4,250.00,0.00,Completed
+244,2025-07-01,39,Keyboard,Electronics,North,2,45.00,0.00,Completed
+245,2025-01-13,86,Yoga Mat,Sports and Outdoors,West,2,30.00,0.00,Cancelled
+246,2025-04-25,133,Bookshelf,Furniture,East,5,150.00,0.00,Completed
+247,2025-06-17,30,Laptop,Electronics,West,3,800.00,0.00,Completed
+248,2025-11-25,77,Desk,Furniture,East,1,250.00,50.00,Cancelled
+249,2025-04-10,124,Monitor,Electronics,South,4,220.00,0.00,Completed
+250,2025-10-12,21,Keyboard,Electronics,East,3,45.00,0.00,Completed
+251,2025-01-02,68,Chair,Furniture,South,1,120.00,6.00,Completed
+252,2025-06-01,115,Coffee Maker,Home and Kitchen,North,2,85.00,0.00,Completed
+253,2025-03-26,12,Yoga Mat,Sports and Outdoors,South,1,30.00,0.00,Completed
+254,2025-09-20,59,Water Bottle,Sports and Outdoors,North,3,20.00,0.00,Completed
+255,2025-04-15,106,Jeans,Clothing,West,3,50.00,0.00,Completed
+256,2025-08-27,3,Bed Frame,Furniture,North,1,350.00,70.00,Completed
+257,2025-03-14,50,Cookware Set,Home and Kitchen,West,4,110.00,88.00,Completed
+258,2025-02-21,97,Laptop,Electronics,East,5,800.00,,Completed
+259,2025-01-15,144,Backpack,Sports and Outdoors,South,4,45.00,0.00,Cancelled
+260,2025-03-19,41,Cookware Set,Home and Kitchen,East,5,110.00,0.00,Completed
+261,2025-06-12,88,Dinnerware Set,Home and Kitchen,South,3,55.00,0.00,Completed
+262,2025-10-26,135,Desk,Furniture,North,2,250.00,0.00,Completed
+263,2025-10-16,32,Sneakers,Clothing,South,5,75.00,0.00,Completed
+264,2025-11-17,79,Laptop,Electronics,North,4,800.00,0.00,Completed
+265,2025-07-20,126,Coffee Maker,Home and Kitchen,West,5,85.00,63.75,Completed
+266,2025-09-14,23,Chair,Furniture,North,3,120.00,0.00,Completed
+267,2025-07-08,70,Coffee Maker,Home and Kitchen,West,4,85.00,0.00,Completed
+268,2025-12-23,117,Dinnerware Set,Home and Kitchen,East,2,55.00,0.00,Completed
+269,2025-11-29,14,Jeans,Clothing,West,1,50.00,0.00,Completed
+270,2025-02-03,61,Yoga Mat,Sports and Outdoors,East,4,30.00,6.00,Completed
+271,2025-05-29,108,Bookshelf,Furniture,South,3,150.00,,Cancelled
+272,2025-07-25,5,Yoga Mat,Sports and Outdoors,East,4,30.00,0.00,Completed
+273,2025-04-01,52,Coffee Maker,Home and Kitchen,South,3,85.00,12.75,Completed
+274,2025-01-02,99,Desk,Furniture,North,5,250.00,0.00,Completed
+275,2025-08-27,146,Dinnerware Set,Home and Kitchen,West,2,55.00,0.00,Completed
+276,2025-04-26,43,Jeans,Clothing,North,4,50.00,40.00,Completed
+277,2025-09-27,90,Water Bottle,Sports and Outdoors,West,1,20.00,0.00,Completed
+278,2025-12-17,137,Jacket,Clothing,East,2,90.00,0.00,Completed
+279,2025-03-07,34,Shirt,Clothing,West,4,30.00,0.00,Completed
+280,2025-01-26,81,Monitor,Electronics,East,3,220.00,0.00,Completed
+281,2025-11-30,128,Cookware Set,Home and Kitchen,South,3,110.00,0.00,Completed
+282,2025-05-07,25,Water Bottle,Sports and Outdoors,East,5,20.00,10.00,Cancelled
+283,2025-02-09,72,Dumbbell Set,Sports and Outdoors,South,3,80.00,0.00,Cancelled
+284,2025-02-09,119,Coffee Maker,Home and Kitchen,North,2,85.00,25.50,Cancelled
+285,2025-10-12,16,Yoga Mat,Sports and Outdoors,South,3,30.00,0.00,Completed
+286,2025-04-14,63,Bookshelf,Furniture,North,3,150.00,67.50,Completed
+287,2025-02-03,110,Yoga Mat,Sports and Outdoors,West,4,30.00,18.00,Completed
+288,2025-08-24,7,Dumbbell Set,Sports and Outdoors,North,4,80.00,0.00,Completed
+289,2025-12-18,54,Water Bottle,Sports and Outdoors,West,4,20.00,8.00,Completed
+290,2025-07-08,101,Jacket,Clothing,East,2,90.00,,Completed
+291,2025-04-17,148,Blender,Home and Kitchen,South,1,65.00,3.25,Completed
+292,2025-04-22,45,Bookshelf,Furniture,East,4,150.00,,Completed
+293,2025-05-15,92,Blender,Home and Kitchen,South,1,65.00,0.00,Completed
+294,2025-08-07,139,Bed Frame,Furniture,North,2,350.00,0.00,Completed
+295,2025-07-03,36,Mouse,Electronics,South,4,25.00,20.00,Completed
+296,2025-11-28,83,Sneakers,Clothing,North,5,75.00,0.00,Completed
+297,2025-04-27,130,Jeans,Clothing,West,2,50.00,10.00,Completed
+298,2025-08-11,27,Chair,Furniture,North,4,120.00,0.00,Completed
+299,2025-08-28,74,Keyboard,Electronics,West,1,45.00,,Cancelled
+300,2025-04-13,121,Chair,Furniture,East,5,120.00,,Cancelled
+301,2025-07-02,18,Keyboard,Electronics,West,1,45.00,6.75,Completed
+302,2025-02-18,65,Chair,Furniture,East,3,120.00,18.00,Completed
+303,2025-05-16,112,Bookshelf,Furniture,South,2,150.00,,Completed
+304,2025-09-20,9,Jeans,Clothing,East,3,50.00,0.00,Completed
+305,2025-11-22,56,Dinnerware Set,Home and Kitchen,South,1,55.00,0.00,Completed
+306,2025-06-15,103,Cookware Set,Home and Kitchen,North,5,110.00,0.00,Completed
+307,2025-11-12,150,Monitor,Electronics,West,3,220.00,0.00,Completed
+308,2025-09-22,47,Keyboard,Electronics,North,4,45.00,0.00,Completed
+309,2025-01-23,94,Chair,Furniture,West,4,120.00,72.00,Completed
+310,2025-04-25,141,Dumbbell Set,Sports and Outdoors,East,1,80.00,8.00,Completed
+311,2025-02-19,38,Monitor,Electronics,West,3,220.00,132.00,Completed
+312,2025-06-17,85,Cookware Set,Home and Kitchen,East,3,110.00,0.00,Completed
+313,2025-12-06,132,Bed Frame,Furniture,South,3,350.00,0.00,Cancelled
+314,2025-09-16,29,Yoga Mat,Sports and Outdoors,East,3,30.00,0.00,Completed
+315,2025-03-08,76,Jacket,Clothing,South,5,90.00,0.00,Completed
+316,2025-02-11,123,Chair,Furniture,North,2,120.00,36.00,Completed
+317,2025-06-16,20,Bookshelf,Furniture,South,4,150.00,0.00,Completed
+318,2025-03-29,67,Dinnerware Set,Home and Kitchen,North,4,55.00,22.00,Cancelled
+319,2025-05-20,114,Mouse,Electronics,West,2,25.00,0.00,Completed
+320,2025-04-05,11,Backpack,Sports and Outdoors,North,1,45.00,,Completed
+321,2025-05-11,58,Shirt,Clothing,West,1,30.00,1.50,Completed
+322,2025-04-17,105,Keyboard,Electronics,East,2,45.00,0.00,Completed
+323,2025-07-01,2,Blender,Home and Kitchen,West,5,65.00,48.75,Completed
+324,2025-05-16,49,Bed Frame,Furniture,East,2,350.00,70.00,Completed
+325,2025-01-14,96,Jeans,Clothing,South,2,50.00,0.00,Completed
+326,2025-06-14,143,Dinnerware Set,Home and Kitchen,North,4,55.00,0.00,Completed
+327,2025-03-20,40,Jeans,Clothing,South,3,50.00,0.00,Completed
+328,2025-12-27,87,Laptop,Electronics,North,4,800.00,,Completed
+329,2025-05-23,134,Keyboard,Electronics,West,1,45.00,0.00,Completed
+330,2025-07-26,31,Dinnerware Set,Home and Kitchen,North,2,55.00,11.00,Cancelled
+331,2025-06-23,78,Mouse,Electronics,West,4,25.00,0.00,Completed
+332,2025-07-10,125,Water Bottle,Sports and Outdoors,East,2,20.00,8.00,Cancelled
+333,2025-11-28,22,Mouse,Electronics,West,2,25.00,0.00,Completed
+334,2025-08-20,69,Backpack,Sports and Outdoors,East,2,45.00,,Completed
+335,2025-10-23,116,Yoga Mat,Sports and Outdoors,South,2,30.00,9.00,Completed
+336,2025-01-06,13,Coffee Maker,Home and Kitchen,East,1,85.00,,Completed
+337,2025-08-29,60,Laptop,Electronics,South,5,800.00,200.00,Completed
+338,2025-06-05,107,Cookware Set,Home and Kitchen,North,1,110.00,22.00,Completed
+339,2025-01-12,4,Monitor,Electronics,South,1,220.00,22.00,Completed
+340,2025-05-09,51,Yoga Mat,Sports and Outdoors,North,5,30.00,22.50,Completed
+341,2025-10-22,98,Coffee Maker,Home and Kitchen,West,5,85.00,63.75,Cancelled
+342,2025-11-17,145,Blender,Home and Kitchen,East,3,65.00,,Completed
+343,2025-11-18,42,Coffee Maker,Home and Kitchen,West,3,85.00,0.00,Completed
+344,2025-10-20,89,Cookware Set,Home and Kitchen,East,2,110.00,0.00,Completed
+345,2025-08-17,136,Sneakers,Clothing,South,4,75.00,60.00,Completed
+346,2025-07-22,33,Jeans,Clothing,East,1,50.00,5.00,Cancelled
+347,2025-04-25,80,Bed Frame,Furniture,South,5,350.00,175.00,Completed
+348,2025-11-04,127,Bookshelf,Furniture,North,2,150.00,15.00,Cancelled
+349,2025-01-08,24,Chair,Furniture,South,5,120.00,90.00,Completed
+350,2025-08-07,71,Cookware Set,Home and Kitchen,North,4,110.00,0.00,Completed
+351,2025-08-28,118,Water Bottle,Sports and Outdoors,West,5,20.00,0.00,Completed
+352,2025-12-28,15,Dumbbell Set,Sports and Outdoors,North,5,80.00,0.00,Completed
+353,2025-03-24,62,Sneakers,Clothing,West,1,75.00,7.50,Completed
+354,2025-05-20,109,Blender,Home and Kitchen,East,3,65.00,9.75,Completed
+355,2025-07-05,6,Backpack,Sports and Outdoors,West,4,45.00,9.00,Completed
+356,2025-08-16,53,Shirt,Clothing,East,2,30.00,0.00,Completed
+357,2025-04-25,100,Backpack,Sports and Outdoors,South,5,45.00,,Completed
+358,2025-12-13,147,Sneakers,Clothing,North,3,75.00,45.00,Completed
+359,2025-12-07,44,Cookware Set,Home and Kitchen,South,4,110.00,88.00,Completed
+360,2025-06-26,91,Coffee Maker,Home and Kitchen,North,4,85.00,17.00,Completed
+361,2025-06-22,138,Shirt,Clothing,West,1,30.00,1.50,Completed
+362,2025-05-25,35,Coffee Maker,Home and Kitchen,North,2,85.00,,Completed
+363,2025-09-17,82,Laptop,Electronics,West,3,800.00,0.00,Completed
+364,2025-06-16,129,Water Bottle,Sports and Outdoors,East,1,20.00,0.00,Completed
+365,2025-10-22,26,Desk,Furniture,West,1,250.00,25.00,Completed
+366,2025-01-14,73,Dinnerware Set,Home and Kitchen,East,2,55.00,0.00,Cancelled
+367,2025-02-12,120,Desk,Furniture,South,1,250.00,0.00,Completed
+368,2025-04-05,17,Shirt,Clothing,East,5,30.00,0.00,Completed
+369,2025-02-27,64,Jacket,Clothing,South,3,90.00,0.00,Completed
+370,2025-01-02,111,Dinnerware Set,Home and Kitchen,North,3,55.00,33.00,Completed
+371,2025-10-21,8,Desk,Furniture,South,2,250.00,50.00,Completed
+372,2025-05-31,55,Bed Frame,Furniture,North,4,350.00,0.00,Completed
+373,2025-11-28,102,Desk,Furniture,West,2,250.00,0.00,Completed
+374,2025-04-24,149,Keyboard,Electronics,East,2,45.00,4.50,Completed
+375,2025-03-04,46,Chair,Furniture,West,2,120.00,36.00,Completed
+376,2025-01-04,93,Keyboard,Electronics,East,3,45.00,,Completed
+377,2025-12-20,140,Chair,Furniture,South,2,120.00,0.00,Completed
+378,2025-04-16,37,Cookware Set,Home and Kitchen,East,3,110.00,66.00,Completed
+379,2025-05-23,84,Monitor,Electronics,South,4,220.00,0.00,Completed
+380,2025-11-11,131,Chair,Furniture,North,1,120.00,,Completed
+381,2025-01-10,28,Keyboard,Electronics,South,2,45.00,0.00,Completed
+382,2025-01-12,75,Yoga Mat,Sports and Outdoors,North,3,30.00,0.00,Completed
+383,2025-07-12,122,Coffee Maker,Home and Kitchen,West,3,85.00,38.25,Completed
+384,2025-03-17,19,Cookware Set,Home and Kitchen,North,3,110.00,0.00,Cancelled
+385,2025-02-14,66,Monitor,Electronics,West,5,220.00,220.00,Cancelled
+386,2025-09-22,113,Desk,Furniture,East,5,250.00,250.00,Cancelled
+387,2025-03-11,10,Dinnerware Set,Home and Kitchen,West,3,55.00,0.00,Completed
+388,2025-03-24,57,Coffee Maker,Home and Kitchen,East,2,85.00,8.50,Completed
+389,2025-04-22,104,Laptop,Electronics,South,1,800.00,0.00,Completed
+390,2025-07-31,1,Cookware Set,Home and Kitchen,East,5,110.00,110.00,Completed
+391,2025-02-22,48,Monitor,Electronics,South,1,220.00,0.00,Completed
+392,2025-08-19,95,Mouse,Electronics,North,2,25.00,5.00,Completed
+393,2025-02-27,142,Dinnerware Set,Home and Kitchen,West,2,55.00,0.00,Cancelled
+394,2025-01-21,39,Shirt,Clothing,North,3,30.00,13.50,Completed
+395,2025-06-23,86,Keyboard,Electronics,West,5,45.00,0.00,Completed
+396,2025-01-29,133,Shirt,Clothing,East,2,30.00,0.00,Completed
+397,2025-09-05,30,Bookshelf,Furniture,West,5,150.00,,Completed
+398,2025-01-21,77,Sneakers,Clothing,East,4,75.00,60.00,Cancelled
+399,2025-02-22,124,Dumbbell Set,Sports and Outdoors,South,2,80.00,16.00,Completed
+400,2025-07-12,21,Dumbbell Set,Sports and Outdoors,East,2,80.00,16.00,Completed
+401,2025-10-07,68,Water Bottle,Sports and Outdoors,South,2,20.00,4.00,Completed
+402,2025-10-20,115,Jeans,Clothing,North,5,50.00,25.00,Completed
+403,2025-11-02,12,Monitor,Electronics,South,5,220.00,0.00,Completed
+404,2025-08-04,59,Laptop,Electronics,North,4,800.00,160.00,Cancelled
+405,2025-11-24,106,Keyboard,Electronics,West,4,45.00,0.00,Completed
+406,2025-07-17,3,Yoga Mat,Sports and Outdoors,North,4,30.00,0.00,Completed
+407,2025-01-12,50,Bookshelf,Furniture,West,1,150.00,22.50,Completed
+408,2025-05-14,97,Monitor,Electronics,East,2,220.00,44.00,Cancelled
+409,2025-07-13,144,Mouse,Electronics,South,2,25.00,0.00,Completed
+410,2025-11-14,41,Laptop,Electronics,East,1,800.00,120.00,Completed
+411,2025-09-14,88,Backpack,Sports and Outdoors,South,2,45.00,13.50,Completed
+412,2025-03-22,135,Shirt,Clothing,North,4,30.00,18.00,Completed
+413,2025-09-02,32,Backpack,Sports and Outdoors,South,4,45.00,27.00,Completed
+414,2025-12-23,79,Jeans,Clothing,North,4,50.00,0.00,Completed
+415,2025-03-07,126,Bed Frame,Furniture,West,2,350.00,0.00,Completed
+416,2025-08-17,23,Cookware Set,Home and Kitchen,North,1,110.00,0.00,Completed
+417,2025-10-31,70,Water Bottle,Sports and Outdoors,West,5,20.00,0.00,Completed
+418,2025-10-09,117,Jacket,Clothing,East,5,90.00,0.00,Completed
+419,2025-04-30,14,Shirt,Clothing,West,4,30.00,0.00,Cancelled
+420,2025-05-28,61,Water Bottle,Sports and Outdoors,East,1,20.00,0.00,Completed
+421,2025-05-03,108,Jeans,Clothing,South,2,50.00,0.00,Completed
+422,2025-01-28,5,Monitor,Electronics,East,1,220.00,0.00,Completed
+423,2025-06-17,52,Desk,Furniture,South,4,250.00,0.00,Completed
+424,2025-12-14,99,Keyboard,Electronics,North,2,45.00,0.00,Completed
+425,2025-12-11,146,Chair,Furniture,West,4,120.00,0.00,Completed
+426,2025-11-04,43,Backpack,Sports and Outdoors,North,4,45.00,27.00,Completed
+427,2025-09-09,90,Chair,Furniture,West,3,120.00,0.00,Completed
+428,2025-12-07,137,Mouse,Electronics,East,3,25.00,15.00,Completed
+429,2025-03-02,34,Sneakers,Clothing,West,1,75.00,0.00,Completed
+430,2025-06-05,81,Backpack,Sports and Outdoors,East,3,45.00,0.00,Completed
+431,2025-05-08,128,Shirt,Clothing,South,5,30.00,22.50,Completed
+432,2025-12-29,25,Backpack,Sports and Outdoors,East,2,45.00,0.00,Cancelled
+433,2025-07-20,72,Laptop,Electronics,South,2,800.00,0.00,Completed
+434,2025-01-07,119,Bed Frame,Furniture,North,5,350.00,0.00,Completed
+435,2025-04-21,16,Jeans,Clothing,South,5,50.00,0.00,Completed
+436,2025-06-05,63,Sneakers,Clothing,North,3,75.00,0.00,Completed
+437,2025-09-30,110,Dumbbell Set,Sports and Outdoors,West,1,80.00,0.00,Completed
+438,2025-11-09,7,Yoga Mat,Sports and Outdoors,North,5,30.00,,Completed
+439,2025-09-09,54,Coffee Maker,Home and Kitchen,West,3,85.00,12.75,Completed
+440,2025-02-06,101,Dumbbell Set,Sports and Outdoors,East,1,80.00,16.00,Completed
+441,2025-12-12,148,Dinnerware Set,Home and Kitchen,South,4,55.00,0.00,Completed
+442,2025-10-19,45,Jeans,Clothing,East,1,50.00,10.00,Completed
+443,2025-03-24,92,Bed Frame,Furniture,South,3,350.00,0.00,Completed
+444,2025-03-20,139,Blender,Home and Kitchen,North,5,65.00,0.00,Completed
+445,2025-09-18,36,Backpack,Sports and Outdoors,South,3,45.00,0.00,Completed
+446,2025-05-07,83,Chair,Furniture,North,3,120.00,0.00,Completed
+447,2025-08-24,130,Jacket,Clothing,West,2,90.00,0.00,Completed
+448,2025-12-29,27,Monitor,Electronics,North,5,220.00,0.00,Completed
+449,2025-02-28,74,Mouse,Electronics,West,4,25.00,0.00,Completed
+450,2025-01-13,121,Blender,Home and Kitchen,East,1,65.00,9.75,Completed
+451,2025-06-23,18,Bookshelf,Furniture,West,5,150.00,0.00,Completed
+452,2025-08-17,65,Yoga Mat,Sports and Outdoors,East,4,30.00,0.00,Completed
+453,2025-06-20,112,Jacket,Clothing,South,1,90.00,13.50,Completed
+454,2025-10-25,9,Desk,Furniture,East,3,250.00,0.00,Completed
+455,2025-03-18,56,Bed Frame,Furniture,South,4,350.00,0.00,Completed
+456,2025-03-21,103,Dumbbell Set,Sports and Outdoors,North,2,80.00,32.00,Completed
+457,2025-03-26,150,Water Bottle,Sports and Outdoors,West,3,20.00,0.00,Completed
+458,2025-08-12,47,Coffee Maker,Home and Kitchen,North,1,85.00,4.25,Completed
+459,2025-03-04,94,Blender,Home and Kitchen,West,4,65.00,39.00,Completed
+460,2025-12-10,141,Water Bottle,Sports and Outdoors,East,4,20.00,8.00,Completed
+461,2025-07-07,38,Dumbbell Set,Sports and Outdoors,West,4,80.00,0.00,Completed
+462,2025-08-15,85,Sneakers,Clothing,East,1,75.00,0.00,Completed
+463,2025-05-13,132,Desk,Furniture,South,5,250.00,250.00,Completed
+464,2025-10-08,29,Bookshelf,Furniture,East,2,150.00,45.00,Completed
+465,2025-08-10,76,Yoga Mat,Sports and Outdoors,South,5,30.00,22.50,Completed
+466,2025-12-11,123,Bookshelf,Furniture,North,1,150.00,7.50,Completed
+467,2025-12-11,20,Chair,Furniture,South,4,120.00,0.00,Completed
+468,2025-07-11,67,Mouse,Electronics,North,5,25.00,25.00,Completed
+469,2025-10-17,114,Monitor,Electronics,West,3,220.00,132.00,Completed
+470,2025-07-22,11,Jacket,Clothing,North,2,90.00,0.00,Completed
+471,2025-02-13,58,Shirt,Clothing,West,3,30.00,13.50,Cancelled
+472,2025-12-12,105,Coffee Maker,Home and Kitchen,East,1,85.00,12.75,Cancelled
+473,2025-11-11,2,Shirt,Clothing,West,2,30.00,9.00,Cancelled
+474,2025-01-18,49,Dinnerware Set,Home and Kitchen,East,3,55.00,16.50,Completed
+475,2025-03-07,96,Desk,Furniture,South,4,250.00,0.00,Completed
+476,2025-04-25,143,Dinnerware Set,Home and Kitchen,North,2,55.00,0.00,Completed
+477,2025-10-15,40,Cookware Set,Home and Kitchen,South,4,110.00,0.00,Completed
+478,2025-08-30,87,Laptop,Electronics,North,5,800.00,200.00,Completed
+479,2025-07-13,134,Jacket,Clothing,West,3,90.00,13.50,Completed
+480,2025-04-25,31,Desk,Furniture,North,4,250.00,100.00,Completed
+481,2025-04-18,78,Sneakers,Clothing,West,3,75.00,22.50,Completed
+482,2025-04-14,125,Dumbbell Set,Sports and Outdoors,East,4,80.00,32.00,Completed
+483,2025-05-17,22,Sneakers,Clothing,West,4,75.00,60.00,Completed
+484,2025-06-26,69,Shirt,Clothing,East,1,30.00,0.00,Completed
+485,2025-09-26,116,Jacket,Clothing,South,1,90.00,0.00,Completed
+486,2025-11-03,13,Chair,Furniture,East,3,120.00,54.00,Completed
+487,2025-08-03,60,Jacket,Clothing,South,1,90.00,0.00,Completed
+488,2025-04-10,107,Water Bottle,Sports and Outdoors,North,2,20.00,0.00,Completed
+489,2025-05-20,4,Dumbbell Set,Sports and Outdoors,South,2,80.00,0.00,Completed
+490,2025-07-08,51,Yoga Mat,Sports and Outdoors,North,3,30.00,13.50,Completed
+491,2025-04-18,98,Coffee Maker,Home and Kitchen,West,4,85.00,0.00,Cancelled
+492,2025-05-25,145,Shirt,Clothing,East,3,30.00,13.50,Completed
+493,2025-02-07,42,Coffee Maker,Home and Kitchen,West,4,85.00,51.00,Completed
+494,2025-07-22,89,Cookware Set,Home and Kitchen,East,4,110.00,88.00,Completed
+495,2025-07-02,136,Dinnerware Set,Home and Kitchen,South,1,55.00,0.00,Completed
+496,2025-03-14,33,Dumbbell Set,Sports and Outdoors,East,4,80.00,32.00,Completed
+497,2025-06-17,80,Monitor,Electronics,South,3,220.00,0.00,Completed
+498,2025-10-26,127,Backpack,Sports and Outdoors,North,5,45.00,33.75,Cancelled
+499,2025-02-12,24,Laptop,Electronics,South,3,800.00,,Completed
+500,2025-05-27,71,Bookshelf,Furniture,North,3,150.00,0.00,Completed
+501,2025-08-01,118,Blender,Home and Kitchen,West,3,65.00,,Completed
+502,2025-02-22,15,Backpack,Sports and Outdoors,North,3,45.00,20.25,Completed
+503,2025-12-26,62,Blender,Home and Kitchen,West,3,65.00,,Completed
+504,2025-01-26,109,Sneakers,Clothing,East,2,75.00,0.00,Cancelled
+505,2025-08-05,6,Desk,Furniture,West,4,250.00,100.00,Completed
+506,2025-01-15,53,Monitor,Electronics,East,3,220.00,132.00,Completed
+507,2025-08-11,100,Mouse,Electronics,South,2,25.00,0.00,Completed
+508,2025-04-02,147,Blender,Home and Kitchen,North,1,65.00,0.00,Completed
+509,2025-02-08,44,Coffee Maker,Home and Kitchen,South,2,85.00,,Completed
+510,2025-10-16,91,Water Bottle,Sports and Outdoors,North,5,20.00,0.00,Completed
+511,2025-06-26,138,Desk,Furniture,West,1,250.00,25.00,Completed
+512,2025-06-06,35,Bed Frame,Furniture,North,4,350.00,0.00,Completed
+513,2025-12-18,82,Mouse,Electronics,West,1,25.00,2.50,Completed
+514,2025-08-04,129,Jacket,Clothing,East,5,90.00,67.50,Completed
+515,2025-09-24,26,Yoga Mat,Sports and Outdoors,West,3,30.00,13.50,Completed
+516,2025-01-29,73,Jacket,Clothing,East,2,90.00,0.00,Completed
+517,2025-06-12,120,Laptop,Electronics,South,3,800.00,,Completed
+518,2025-04-19,17,Dumbbell Set,Sports and Outdoors,East,4,80.00,32.00,Completed
+519,2025-04-10,64,Bed Frame,Furniture,South,5,350.00,0.00,Cancelled
+520,2025-10-19,111,Laptop,Electronics,North,5,800.00,200.00,Completed
+521,2025-06-21,8,Keyboard,Electronics,South,3,45.00,0.00,Completed
+522,2025-04-23,55,Laptop,Electronics,North,5,800.00,200.00,Completed
+523,2025-08-28,102,Jacket,Clothing,West,2,90.00,,Completed
+524,2025-07-03,149,Mouse,Electronics,East,2,25.00,0.00,Completed
+525,2025-07-05,46,Monitor,Electronics,West,3,220.00,0.00,Completed
+526,2025-09-06,93,Dumbbell Set,Sports and Outdoors,East,5,80.00,0.00,Completed
+527,2025-10-07,140,Water Bottle,Sports and Outdoors,South,5,20.00,0.00,Completed
+528,2025-11-29,37,Backpack,Sports and Outdoors,East,5,45.00,,Completed
+529,2025-06-27,84,Shirt,Clothing,South,1,30.00,,Completed
+530,2025-09-08,131,Jeans,Clothing,North,4,50.00,20.00,Completed
+531,2025-08-18,28,Dinnerware Set,Home and Kitchen,South,5,55.00,0.00,Completed
+532,2025-04-10,75,Desk,Furniture,North,4,250.00,100.00,Completed
+533,2025-09-17,122,Water Bottle,Sports and Outdoors,West,3,20.00,0.00,Completed
+534,2025-07-10,19,Yoga Mat,Sports and Outdoors,North,2,30.00,3.00,Completed
+535,2025-11-26,66,Coffee Maker,Home and Kitchen,West,1,85.00,0.00,Completed
+536,2025-05-26,113,Laptop,Electronics,East,2,800.00,240.00,Cancelled
+537,2025-09-05,10,Backpack,Sports and Outdoors,West,4,45.00,9.00,Completed
+538,2025-02-08,57,Dinnerware Set,Home and Kitchen,East,2,55.00,0.00,Completed
+539,2025-10-01,104,Cookware Set,Home and Kitchen,South,4,110.00,0.00,Completed
+540,2025-09-09,1,Keyboard,Electronics,East,4,45.00,27.00,Completed
+541,2025-07-10,48,Laptop,Electronics,South,3,800.00,0.00,Completed
+542,2025-06-14,95,Bookshelf,Furniture,North,1,150.00,0.00,Completed
+543,2025-08-22,142,Shirt,Clothing,West,2,30.00,0.00,Cancelled
+544,2025-12-08,39,Sneakers,Clothing,North,5,75.00,0.00,Completed
+545,2025-09-11,86,Desk,Furniture,West,1,250.00,25.00,Completed
+546,2025-07-31,133,Water Bottle,Sports and Outdoors,East,1,20.00,0.00,Completed
+547,2025-11-30,30,Dumbbell Set,Sports and Outdoors,West,1,80.00,0.00,Completed
+548,2025-07-27,77,Chair,Furniture,East,2,120.00,36.00,Completed
+549,2025-06-21,124,Keyboard,Electronics,South,3,45.00,0.00,Completed
+550,2025-09-02,21,Bed Frame,Furniture,East,2,350.00,0.00,Cancelled
+551,2025-01-06,68,Desk,Furniture,South,2,250.00,100.00,Completed
+552,2025-02-22,115,Monitor,Electronics,North,1,220.00,22.00,Completed
+553,2025-01-10,12,Desk,Furniture,South,4,250.00,0.00,Completed
+554,2025-09-02,59,Coffee Maker,Home and Kitchen,North,1,85.00,0.00,Completed
+555,2025-01-17,106,Laptop,Electronics,West,3,800.00,0.00,Completed
+556,2025-05-28,3,Keyboard,Electronics,North,2,45.00,0.00,Completed
+557,2025-07-15,50,Blender,Home and Kitchen,West,4,65.00,13.00,Completed
+558,2025-10-30,97,Cookware Set,Home and Kitchen,East,3,110.00,66.00,Completed
+559,2025-11-07,144,Water Bottle,Sports and Outdoors,South,4,20.00,0.00,Completed
+560,2025-08-08,41,Blender,Home and Kitchen,East,4,65.00,13.00,Completed
+561,2025-12-16,88,Backpack,Sports and Outdoors,South,2,45.00,4.50,Completed
+562,2025-08-12,135,Laptop,Electronics,North,3,800.00,120.00,Completed
+563,2025-04-11,32,Bookshelf,Furniture,South,5,150.00,37.50,Completed
+564,2025-01-04,79,Dumbbell Set,Sports and Outdoors,North,5,80.00,0.00,Completed
+565,2025-11-27,126,Monitor,Electronics,West,3,220.00,132.00,Completed
+566,2025-01-25,23,Jeans,Clothing,North,5,50.00,0.00,Cancelled
+567,2025-04-06,70,Bed Frame,Furniture,West,3,350.00,0.00,Cancelled
+568,2025-09-29,117,Bookshelf,Furniture,East,4,150.00,0.00,Completed
+569,2025-05-26,14,Chair,Furniture,West,1,120.00,0.00,Completed
+570,2025-01-30,61,Cookware Set,Home and Kitchen,East,4,110.00,0.00,Completed
+571,2025-09-16,108,Monitor,Electronics,South,5,220.00,0.00,Completed
+572,2025-12-26,5,Cookware Set,Home and Kitchen,East,1,110.00,22.00,Completed
+573,2025-09-27,52,Monitor,Electronics,South,5,220.00,0.00,Completed
+574,2025-03-30,99,Yoga Mat,Sports and Outdoors,North,3,30.00,4.50,Cancelled
+575,2025-07-07,146,Backpack,Sports and Outdoors,West,4,45.00,27.00,Completed
+576,2025-07-28,43,Shirt,Clothing,North,4,30.00,18.00,Completed
+577,2025-12-17,90,Keyboard,Electronics,West,4,45.00,0.00,Completed
+578,2025-02-25,137,Bed Frame,Furniture,East,4,350.00,280.00,Cancelled
+579,2025-11-16,34,Cookware Set,Home and Kitchen,West,2,110.00,0.00,Completed
+580,2025-02-03,81,Keyboard,Electronics,East,3,45.00,20.25,Completed
+581,2025-01-06,128,Blender,Home and Kitchen,South,2,65.00,0.00,Completed
+582,2025-07-13,25,Coffee Maker,Home and Kitchen,East,5,85.00,0.00,Completed
+583,2025-06-05,72,Shirt,Clothing,South,5,30.00,,Completed
+584,2025-11-04,119,Monitor,Electronics,North,3,220.00,0.00,Completed
+585,2025-04-24,16,Dumbbell Set,Sports and Outdoors,South,5,80.00,40.00,Completed
+586,2025-03-21,63,Dinnerware Set,Home and Kitchen,North,1,55.00,0.00,Completed
+587,2025-01-17,110,Jeans,Clothing,West,1,50.00,5.00,Completed
+588,2025-08-23,7,Shirt,Clothing,North,5,30.00,0.00,Completed
+589,2025-06-11,54,Jacket,Clothing,West,1,90.00,0.00,Completed
+590,2025-05-05,101,Monitor,Electronics,East,5,220.00,110.00,Completed
+591,2025-12-24,148,Jeans,Clothing,South,1,50.00,0.00,Completed
+592,2025-07-05,45,Dinnerware Set,Home and Kitchen,East,1,55.00,0.00,Cancelled
+593,2025-04-20,92,Desk,Furniture,South,4,250.00,0.00,Cancelled
+594,2025-01-18,139,Backpack,Sports and Outdoors,North,4,45.00,9.00,Completed
+595,2025-12-06,36,Shirt,Clothing,South,1,30.00,1.50,Completed
+596,2025-07-13,83,Backpack,Sports and Outdoors,North,4,45.00,9.00,Completed
+597,2025-12-14,130,Shirt,Clothing,West,5,30.00,22.50,Completed
+598,2025-10-30,27,Desk,Furniture,North,3,250.00,75.00,Completed
+599,2025-07-19,74,Water Bottle,Sports and Outdoors,West,3,20.00,0.00,Completed
+600,2025-08-30,121,Dinnerware Set,Home and Kitchen,East,2,55.00,0.00,Completed
+601,2025-10-15,18,Desk,Furniture,West,1,250.00,0.00,Completed
+602,2025-10-10,65,Bed Frame,Furniture,East,2,350.00,70.00,Completed
+603,2025-09-25,112,Dumbbell Set,Sports and Outdoors,South,3,80.00,24.00,Completed
+604,2025-07-10,9,Keyboard,Electronics,East,1,45.00,0.00,Completed
+605,2025-10-22,56,Shirt,Clothing,South,2,30.00,0.00,Completed
+606,2025-12-10,103,Coffee Maker,Home and Kitchen,North,1,85.00,,Cancelled
+607,2025-06-18,150,Blender,Home and Kitchen,West,4,65.00,13.00,Completed
+608,2025-04-24,47,Mouse,Electronics,North,3,25.00,7.50,Completed
+609,2025-02-22,94,Monitor,Electronics,West,2,220.00,0.00,Completed
+610,2025-10-01,141,Bookshelf,Furniture,East,3,150.00,,Completed
+611,2025-09-06,38,Laptop,Electronics,West,5,800.00,600.00,Completed
+612,2025-12-09,85,Coffee Maker,Home and Kitchen,East,3,85.00,12.75,Completed
+613,2025-07-10,132,Shirt,Clothing,South,1,30.00,4.50,Completed
+614,2025-10-02,29,Monitor,Electronics,East,4,220.00,0.00,Completed
+615,2025-12-12,76,Desk,Furniture,South,3,250.00,75.00,Completed
+616,2025-11-14,123,Monitor,Electronics,North,1,220.00,0.00,Completed
+617,2025-02-13,20,Dumbbell Set,Sports and Outdoors,South,1,80.00,0.00,Completed
+618,2025-06-18,67,Yoga Mat,Sports and Outdoors,North,3,30.00,,Completed
+619,2025-11-24,114,Bookshelf,Furniture,West,3,150.00,,Completed
+620,2025-04-12,11,Jeans,Clothing,North,2,50.00,10.00,Completed
+621,2025-01-25,58,Bed Frame,Furniture,West,1,350.00,0.00,Completed
+622,2025-05-01,105,Mouse,Electronics,East,4,25.00,0.00,Completed
+623,2025-08-16,2,Dinnerware Set,Home and Kitchen,West,5,55.00,0.00,Completed
+624,2025-03-02,49,Chair,Furniture,East,5,120.00,0.00,Completed
+625,2025-02-14,96,Bookshelf,Furniture,South,5,150.00,37.50,Completed
+626,2025-12-25,143,Shirt,Clothing,North,2,30.00,3.00,Completed
+627,2025-10-30,40,Keyboard,Electronics,South,1,45.00,6.75,Completed
+628,2025-05-26,87,Bed Frame,Furniture,North,5,350.00,350.00,Completed
+629,2025-09-16,134,Jeans,Clothing,West,1,50.00,0.00,Completed
+630,2025-01-17,31,Yoga Mat,Sports and Outdoors,North,1,30.00,0.00,Completed
+631,2025-01-14,78,Keyboard,Electronics,West,3,45.00,0.00,Completed
+632,2025-12-29,125,Chair,Furniture,East,2,120.00,0.00,Completed
+633,2025-09-02,22,Bookshelf,Furniture,West,2,150.00,0.00,Completed
+634,2025-01-28,69,Mouse,Electronics,East,1,25.00,2.50,Completed
+635,2025-05-04,116,Monitor,Electronics,South,4,220.00,88.00,Completed
+636,2025-05-30,13,Cookware Set,Home and Kitchen,East,4,110.00,0.00,Completed
+637,2025-09-29,60,Bed Frame,Furniture,South,2,350.00,70.00,Completed
+638,2025-01-25,107,Jacket,Clothing,North,4,90.00,54.00,Completed
+639,2025-03-10,4,Shirt,Clothing,South,2,30.00,9.00,Completed
+640,2025-01-02,51,Sneakers,Clothing,North,3,75.00,0.00,Completed
+641,2025-12-21,98,Dumbbell Set,Sports and Outdoors,West,5,80.00,80.00,Completed
+642,2025-04-29,145,Water Bottle,Sports and Outdoors,East,4,20.00,0.00,Completed
+643,2025-06-11,42,Cookware Set,Home and Kitchen,West,2,110.00,44.00,Completed
+644,2025-05-02,89,Keyboard,Electronics,East,4,45.00,0.00,Cancelled
+645,2025-08-31,136,Chair,Furniture,South,5,120.00,90.00,Completed
+646,2025-03-28,33,Bookshelf,Furniture,East,5,150.00,,Completed
+647,2025-09-17,80,Shirt,Clothing,South,3,30.00,,Cancelled
+648,2025-08-10,127,Desk,Furniture,North,1,250.00,0.00,Completed
+649,2025-09-04,24,Bed Frame,Furniture,South,4,350.00,0.00,Completed
+650,2025-09-07,71,Coffee Maker,Home and Kitchen,North,5,85.00,,Completed
+651,2025-06-16,118,Chair,Furniture,West,5,120.00,0.00,Completed
+652,2025-11-24,15,Coffee Maker,Home and Kitchen,North,4,85.00,17.00,Completed
+653,2025-08-22,62,Blender,Home and Kitchen,West,4,65.00,0.00,Completed
+654,2025-10-11,109,Bed Frame,Furniture,East,5,350.00,175.00,Cancelled
+655,2025-01-07,6,Desk,Furniture,West,4,250.00,200.00,Completed
+656,2025-12-14,53,Sneakers,Clothing,East,2,75.00,30.00,Completed
+657,2025-02-26,100,Jeans,Clothing,South,2,50.00,0.00,Completed
+658,2025-12-21,147,Chair,Furniture,North,4,120.00,0.00,Completed
+659,2025-08-23,44,Coffee Maker,Home and Kitchen,South,3,85.00,0.00,Cancelled
+660,2025-04-29,91,Desk,Furniture,North,5,250.00,0.00,Completed
+661,2025-08-11,138,Monitor,Electronics,West,5,220.00,0.00,Completed
+662,2025-09-09,35,Mouse,Electronics,North,2,25.00,0.00,Completed
+663,2025-06-27,82,Dinnerware Set,Home and Kitchen,West,2,55.00,0.00,Completed
+664,2025-06-06,129,Yoga Mat,Sports and Outdoors,East,4,30.00,0.00,Completed
+665,2025-06-19,26,Bookshelf,Furniture,West,5,150.00,37.50,Completed
+666,2025-04-25,73,Laptop,Electronics,East,2,800.00,0.00,Completed
+667,2025-01-30,120,Bookshelf,Furniture,South,5,150.00,37.50,Completed
+668,2025-05-26,17,Sneakers,Clothing,East,5,75.00,37.50,Completed
+669,2025-08-07,64,Dumbbell Set,Sports and Outdoors,South,3,80.00,0.00,Completed
+670,2025-09-07,111,Chair,Furniture,North,5,120.00,30.00,Completed
+671,2025-03-04,8,Jacket,Clothing,South,3,90.00,0.00,Completed
+672,2025-10-05,55,Blender,Home and Kitchen,North,4,65.00,0.00,Cancelled
+673,2025-12-10,102,Coffee Maker,Home and Kitchen,West,3,85.00,12.75,Completed
+674,2025-07-21,149,Dumbbell Set,Sports and Outdoors,East,3,80.00,0.00,Completed
+675,2025-11-23,46,Bed Frame,Furniture,West,2,350.00,0.00,Completed
+676,2025-07-12,93,Mouse,Electronics,East,1,25.00,0.00,Cancelled
+677,2025-10-13,140,Bed Frame,Furniture,South,3,350.00,210.00,Completed
+678,2025-04-13,37,Backpack,Sports and Outdoors,East,2,45.00,0.00,Completed
+679,2025-04-17,84,Laptop,Electronics,South,2,800.00,80.00,Completed
+680,2025-12-06,131,Sneakers,Clothing,North,2,75.00,0.00,Completed
+681,2025-10-19,28,Desk,Furniture,South,5,250.00,0.00,Completed
+682,2025-10-29,75,Sneakers,Clothing,North,2,75.00,0.00,Completed
+683,2025-11-03,122,Mouse,Electronics,West,3,25.00,15.00,Completed
+684,2025-11-19,19,Coffee Maker,Home and Kitchen,North,2,85.00,0.00,Completed
+685,2025-02-11,66,Laptop,Electronics,West,3,800.00,120.00,Completed
+686,2025-08-15,113,Backpack,Sports and Outdoors,East,1,45.00,6.75,Completed
+687,2025-05-26,10,Blender,Home and Kitchen,West,5,65.00,0.00,Completed
+688,2025-08-25,57,Mouse,Electronics,East,2,25.00,5.00,Completed
+689,2025-06-05,104,Monitor,Electronics,South,1,220.00,22.00,Completed
+690,2025-11-17,1,Jacket,Clothing,East,3,90.00,0.00,Completed
+691,2025-10-03,48,Chair,Furniture,South,5,120.00,30.00,Completed
+692,2025-09-07,95,Jacket,Clothing,North,3,90.00,0.00,Completed
+693,2025-07-11,142,Laptop,Electronics,West,2,800.00,0.00,Completed
+694,2025-10-19,39,Sneakers,Clothing,North,3,75.00,0.00,Completed
+695,2025-09-26,86,Dumbbell Set,Sports and Outdoors,West,1,80.00,16.00,Completed
+696,2025-10-28,133,Monitor,Electronics,East,5,220.00,220.00,Completed
+697,2025-02-16,30,Dumbbell Set,Sports and Outdoors,West,5,80.00,0.00,Completed
+698,2025-12-09,77,Shirt,Clothing,East,2,30.00,,Completed
+699,2025-02-12,124,Keyboard,Electronics,South,1,45.00,,Completed
+700,2025-11-07,21,Chair,Furniture,East,1,120.00,0.00,Completed
+701,2025-01-15,68,Bookshelf,Furniture,South,5,150.00,37.50,Cancelled
+702,2025-09-04,115,Yoga Mat,Sports and Outdoors,North,5,30.00,,Completed
+703,2025-06-22,12,Keyboard,Electronics,South,4,45.00,0.00,Completed
+704,2025-12-19,59,Cookware Set,Home and Kitchen,North,2,110.00,0.00,Completed
+705,2025-05-23,106,Sneakers,Clothing,West,3,75.00,45.00,Completed
+706,2025-07-19,3,Jeans,Clothing,North,2,50.00,20.00,Completed
+707,2025-12-25,50,Monitor,Electronics,West,3,220.00,132.00,Completed
+708,2025-03-10,97,Coffee Maker,Home and Kitchen,East,3,85.00,0.00,Completed
+709,2025-11-16,144,Blender,Home and Kitchen,South,2,65.00,0.00,Completed
+710,2025-01-31,41,Jeans,Clothing,East,1,50.00,0.00,Completed
+711,2025-10-19,88,Sneakers,Clothing,South,1,75.00,0.00,Completed
+712,2025-10-21,135,Dumbbell Set,Sports and Outdoors,North,4,80.00,0.00,Cancelled
+713,2025-04-23,32,Monitor,Electronics,South,5,220.00,0.00,Completed
+714,2025-03-26,79,Laptop,Electronics,North,2,800.00,80.00,Completed
+715,2025-06-26,126,Backpack,Sports and Outdoors,West,1,45.00,2.25,Completed
+716,2025-05-01,23,Chair,Furniture,North,3,120.00,0.00,Cancelled
+717,2025-10-10,70,Backpack,Sports and Outdoors,West,3,45.00,0.00,Completed
+718,2025-01-29,117,Sneakers,Clothing,East,4,75.00,0.00,Completed
+719,2025-11-25,14,Dumbbell Set,Sports and Outdoors,West,3,80.00,0.00,Cancelled
+720,2025-07-08,61,Coffee Maker,Home and Kitchen,East,1,85.00,4.25,Completed
+721,2025-03-18,108,Yoga Mat,Sports and Outdoors,South,1,30.00,,Completed
+722,2025-07-20,5,Jacket,Clothing,East,2,90.00,0.00,Completed
+723,2025-11-19,52,Blender,Home and Kitchen,South,4,65.00,0.00,Completed
+724,2025-02-09,99,Dinnerware Set,Home and Kitchen,North,2,55.00,11.00,Completed
+725,2025-01-17,146,Mouse,Electronics,West,3,25.00,0.00,Completed
+726,2025-06-16,43,Water Bottle,Sports and Outdoors,North,2,20.00,4.00,Completed
+727,2025-06-03,90,Mouse,Electronics,West,2,25.00,0.00,Completed
+728,2025-12-10,137,Yoga Mat,Sports and Outdoors,East,4,30.00,18.00,Completed
+729,2025-09-18,34,Bookshelf,Furniture,West,3,150.00,0.00,Cancelled
+730,2025-04-01,81,Dinnerware Set,Home and Kitchen,East,3,55.00,33.00,Completed
+731,2025-03-24,128,Mouse,Electronics,South,1,25.00,0.00,Completed
+732,2025-05-11,25,Bed Frame,Furniture,East,4,350.00,140.00,Completed
+733,2025-10-18,72,Cookware Set,Home and Kitchen,South,3,110.00,33.00,Completed
+734,2025-11-15,119,Backpack,Sports and Outdoors,North,4,45.00,,Completed
+735,2025-05-25,16,Shirt,Clothing,South,5,30.00,0.00,Completed
+736,2025-12-02,63,Jacket,Clothing,North,1,90.00,13.50,Completed
+737,2025-04-16,110,Yoga Mat,Sports and Outdoors,West,5,30.00,0.00,Completed
+738,2025-12-24,7,Desk,Furniture,North,4,250.00,0.00,Completed
+739,2025-11-01,54,Monitor,Electronics,West,4,220.00,176.00,Completed
+740,2025-07-03,101,Shirt,Clothing,East,4,30.00,6.00,Completed
+741,2025-06-28,148,Jacket,Clothing,South,5,90.00,,Completed
+742,2025-12-10,45,Chair,Furniture,East,4,120.00,,Completed
+743,2025-12-10,92,Jacket,Clothing,South,1,90.00,0.00,Completed
+744,2025-07-06,139,Mouse,Electronics,North,4,25.00,20.00,Cancelled
+745,2025-12-09,36,Water Bottle,Sports and Outdoors,South,4,20.00,0.00,Completed
+746,2025-01-31,83,Jeans,Clothing,North,3,50.00,0.00,Cancelled
+747,2025-07-08,130,Monitor,Electronics,West,5,220.00,0.00,Completed
+748,2025-10-08,27,Keyboard,Electronics,North,4,45.00,27.00,Completed
+749,2025-08-25,74,Chair,Furniture,West,1,120.00,0.00,Completed
+750,2025-04-30,121,Desk,Furniture,East,5,250.00,0.00,Completed
+751,2025-11-03,18,Bed Frame,Furniture,West,2,350.00,70.00,Cancelled
+752,2025-06-24,65,Cookware Set,Home and Kitchen,East,2,110.00,22.00,Completed
+753,2025-03-09,112,Water Bottle,Sports and Outdoors,South,1,20.00,0.00,Cancelled
+754,2025-12-28,9,Blender,Home and Kitchen,East,2,65.00,6.50,Cancelled
+755,2025-03-31,56,Jacket,Clothing,South,5,90.00,22.50,Completed
+756,2025-08-27,103,Laptop,Electronics,North,1,800.00,120.00,Completed
+757,2025-02-04,150,Coffee Maker,Home and Kitchen,West,2,85.00,,Cancelled
+758,2025-11-15,47,Monitor,Electronics,North,3,220.00,0.00,Completed
+759,2025-11-20,94,Cookware Set,Home and Kitchen,West,5,110.00,55.00,Completed
+760,2025-04-28,141,Keyboard,Electronics,East,2,45.00,13.50,Completed
+761,2025-06-20,38,Shirt,Clothing,West,2,30.00,0.00,Completed
+762,2025-03-05,85,Keyboard,Electronics,East,1,45.00,6.75,Completed
+763,2025-01-21,132,Laptop,Electronics,South,3,800.00,0.00,Completed
+764,2025-08-28,29,Sneakers,Clothing,East,4,75.00,0.00,Completed
+765,2025-08-18,76,Jeans,Clothing,South,5,50.00,0.00,Completed
+766,2025-06-24,123,Monitor,Electronics,North,5,220.00,0.00,Completed
+767,2025-05-29,20,Cookware Set,Home and Kitchen,South,5,110.00,0.00,Completed
+768,2025-09-04,67,Shirt,Clothing,North,3,30.00,,Completed
+769,2025-04-18,114,Bookshelf,Furniture,West,3,150.00,0.00,Completed
+770,2025-08-24,11,Dinnerware Set,Home and Kitchen,North,5,55.00,55.00,Completed
+771,2025-01-28,58,Desk,Furniture,West,3,250.00,0.00,Cancelled
+772,2025-05-23,105,Bed Frame,Furniture,East,2,350.00,0.00,Completed
+773,2025-05-18,2,Jeans,Clothing,West,1,50.00,0.00,Completed
+774,2025-08-20,49,Backpack,Sports and Outdoors,East,4,45.00,0.00,Cancelled
+775,2025-03-12,96,Laptop,Electronics,South,5,800.00,,Completed
+776,2025-09-23,143,Jacket,Clothing,North,1,90.00,13.50,Completed
+777,2025-01-23,40,Chair,Furniture,South,5,120.00,90.00,Completed
+778,2025-12-05,87,Mouse,Electronics,North,1,25.00,5.00,Completed
+779,2025-08-18,134,Bed Frame,Furniture,West,2,350.00,0.00,Completed
+780,2025-01-27,31,Yoga Mat,Sports and Outdoors,North,2,30.00,0.00,Cancelled
+781,2025-01-02,78,Keyboard,Electronics,West,5,45.00,11.25,Completed
+782,2025-09-06,125,Yoga Mat,Sports and Outdoors,East,1,30.00,0.00,Completed
+783,2025-07-14,22,Keyboard,Electronics,West,5,45.00,,Cancelled
+784,2025-04-04,69,Dumbbell Set,Sports and Outdoors,East,5,80.00,40.00,Completed
+785,2025-08-17,116,Dinnerware Set,Home and Kitchen,South,1,55.00,0.00,Completed
+786,2025-02-26,13,Desk,Furniture,East,4,250.00,200.00,Completed
+787,2025-11-06,60,Dinnerware Set,Home and Kitchen,South,1,55.00,11.00,Completed
+788,2025-12-17,107,Bookshelf,Furniture,North,3,150.00,22.50,Cancelled
+789,2025-08-05,4,Chair,Furniture,South,2,120.00,,Completed
+790,2025-03-02,51,Jeans,Clothing,North,2,50.00,0.00,Completed
+791,2025-10-29,98,Sneakers,Clothing,West,2,75.00,30.00,Completed
+792,2025-07-03,145,Jeans,Clothing,East,5,50.00,25.00,Completed
+793,2025-04-07,42,Sneakers,Clothing,West,2,75.00,0.00,Completed
+794,2025-03-17,89,Laptop,Electronics,East,3,800.00,,Completed
+795,2025-03-15,136,Keyboard,Electronics,South,1,45.00,,Completed
+796,2025-03-19,33,Yoga Mat,Sports and Outdoors,East,4,30.00,18.00,Completed
+797,2025-09-17,80,Jacket,Clothing,South,4,90.00,18.00,Completed
+798,2025-12-28,127,Dinnerware Set,Home and Kitchen,North,4,55.00,0.00,Completed
+799,2025-07-22,24,Desk,Furniture,South,2,250.00,0.00,Completed
+800,2025-05-09,71,Desk,Furniture,North,5,250.00,250.00,Completed
+801,2025-01-20,118,Dinnerware Set,Home and Kitchen,West,4,55.00,0.00,Completed
+802,2025-01-30,15,Cookware Set,Home and Kitchen,North,2,110.00,0.00,Completed
+803,2025-06-11,62,Sneakers,Clothing,West,1,75.00,7.50,Completed
+804,2025-05-01,109,Shirt,Clothing,East,2,30.00,3.00,Completed
+805,2025-03-14,6,Keyboard,Electronics,West,2,45.00,0.00,Completed
+806,2025-11-28,53,Shirt,Clothing,East,2,30.00,,Cancelled
+807,2025-10-28,100,Bookshelf,Furniture,South,4,150.00,30.00,Completed
+808,2025-04-21,147,Sneakers,Clothing,North,1,75.00,0.00,Completed
+809,2025-07-11,44,Desk,Furniture,South,2,250.00,0.00,Completed
+810,2025-11-23,91,Laptop,Electronics,North,4,800.00,,Completed
+811,2025-03-22,138,Coffee Maker,Home and Kitchen,West,5,85.00,63.75,Completed
+812,2025-07-19,35,Blender,Home and Kitchen,North,1,65.00,3.25,Completed
+813,2025-09-18,82,Coffee Maker,Home and Kitchen,West,3,85.00,12.75,Completed
+814,2025-08-21,129,Desk,Furniture,East,5,250.00,0.00,Completed
+815,2025-03-27,26,Dinnerware Set,Home and Kitchen,West,2,55.00,0.00,Completed
+816,2025-07-08,73,Dumbbell Set,Sports and Outdoors,East,3,80.00,48.00,Completed
+817,2025-05-05,120,Sneakers,Clothing,South,3,75.00,0.00,Completed
+818,2025-07-31,17,Bookshelf,Furniture,East,5,150.00,0.00,Cancelled
+819,2025-01-13,64,Blender,Home and Kitchen,South,2,65.00,0.00,Cancelled
+820,2025-12-03,111,Bed Frame,Furniture,North,3,350.00,0.00,Completed
+821,2025-02-19,8,Desk,Furniture,South,2,250.00,0.00,Completed
+822,2025-06-02,55,Monitor,Electronics,North,5,220.00,0.00,Completed
+823,2025-04-23,102,Jeans,Clothing,West,3,50.00,0.00,Completed
+824,2025-12-08,149,Bookshelf,Furniture,East,3,150.00,0.00,Completed
+825,2025-04-23,46,Laptop,Electronics,West,4,800.00,,Completed
+826,2025-09-21,93,Jacket,Clothing,East,5,90.00,67.50,Completed
+827,2025-03-05,140,Chair,Furniture,South,5,120.00,,Completed
+828,2025-05-27,37,Mouse,Electronics,East,2,25.00,10.00,Completed
+829,2025-04-28,84,Sneakers,Clothing,South,1,75.00,0.00,Completed
+830,2025-03-17,131,Keyboard,Electronics,North,3,45.00,0.00,Completed
+831,2025-10-21,28,Shirt,Clothing,South,1,30.00,0.00,Completed
+832,2025-10-22,75,Keyboard,Electronics,North,1,45.00,,Completed
+833,2025-11-25,122,Yoga Mat,Sports and Outdoors,West,2,30.00,0.00,Completed
+834,2025-12-26,19,Monitor,Electronics,North,2,220.00,88.00,Completed
+835,2025-11-05,66,Dumbbell Set,Sports and Outdoors,West,2,80.00,16.00,Cancelled
+836,2025-04-03,113,Water Bottle,Sports and Outdoors,East,3,20.00,0.00,Cancelled
+837,2025-01-05,10,Cookware Set,Home and Kitchen,West,1,110.00,22.00,Completed
+838,2025-08-01,57,Chair,Furniture,East,1,120.00,0.00,Completed
+839,2025-09-07,104,Bookshelf,Furniture,South,2,150.00,0.00,Completed
+840,2025-04-09,1,Dumbbell Set,Sports and Outdoors,East,1,80.00,0.00,Completed
+841,2025-08-16,48,Water Bottle,Sports and Outdoors,South,4,20.00,0.00,Cancelled
+842,2025-11-01,95,Cookware Set,Home and Kitchen,North,3,110.00,0.00,Completed
+843,2025-07-18,142,Water Bottle,Sports and Outdoors,West,3,20.00,6.00,Completed
+844,2025-05-16,39,Shirt,Clothing,North,4,30.00,6.00,Completed
+845,2025-06-23,86,Keyboard,Electronics,West,3,45.00,0.00,Completed
+846,2025-03-13,133,Yoga Mat,Sports and Outdoors,East,3,30.00,0.00,Completed
+847,2025-11-16,30,Coffee Maker,Home and Kitchen,West,1,85.00,12.75,Completed
+848,2025-10-18,77,Monitor,Electronics,East,1,220.00,44.00,Completed
+849,2025-01-24,124,Cookware Set,Home and Kitchen,South,2,110.00,44.00,Completed
+850,2025-03-22,21,Laptop,Electronics,East,4,800.00,480.00,Completed
+851,2025-03-14,68,Bookshelf,Furniture,South,4,150.00,30.00,Completed
+852,2025-11-22,115,Chair,Furniture,North,3,120.00,0.00,Completed
+853,2025-05-29,12,Coffee Maker,Home and Kitchen,South,1,85.00,0.00,Cancelled
+854,2025-06-19,59,Mouse,Electronics,North,4,25.00,10.00,Completed
+855,2025-04-19,106,Sneakers,Clothing,West,5,75.00,37.50,Cancelled
+856,2025-01-07,3,Jeans,Clothing,North,2,50.00,20.00,Cancelled
+857,2025-08-10,50,Monitor,Electronics,West,3,220.00,0.00,Completed
+858,2025-11-10,97,Coffee Maker,Home and Kitchen,East,2,85.00,8.50,Cancelled
+859,2025-05-12,144,Yoga Mat,Sports and Outdoors,South,4,30.00,,Completed
+860,2025-05-10,41,Dinnerware Set,Home and Kitchen,East,2,55.00,0.00,Cancelled
+861,2025-04-03,88,Dumbbell Set,Sports and Outdoors,South,1,80.00,8.00,Completed
+862,2025-03-03,135,Dinnerware Set,Home and Kitchen,North,1,55.00,0.00,Completed
+863,2025-05-17,32,Dumbbell Set,Sports and Outdoors,South,4,80.00,0.00,Cancelled
+864,2025-08-14,79,Keyboard,Electronics,North,5,45.00,,Completed
+865,2025-11-18,126,Laptop,Electronics,West,3,800.00,,Cancelled
+866,2025-11-09,23,Coffee Maker,Home and Kitchen,North,3,85.00,0.00,Cancelled
+867,2025-06-02,70,Chair,Furniture,West,1,120.00,0.00,Completed
+868,2025-05-30,117,Jeans,Clothing,East,5,50.00,0.00,Completed
+869,2025-05-30,14,Bed Frame,Furniture,West,5,350.00,175.00,Cancelled
+870,2025-01-18,61,Backpack,Sports and Outdoors,East,1,45.00,2.25,Completed
+871,2025-05-01,108,Shirt,Clothing,South,4,30.00,,Completed
+872,2025-02-24,5,Bookshelf,Furniture,East,3,150.00,0.00,Completed
+873,2025-07-23,52,Yoga Mat,Sports and Outdoors,South,4,30.00,0.00,Completed
+874,2025-06-15,99,Dinnerware Set,Home and Kitchen,North,1,55.00,11.00,Completed
+875,2025-03-16,146,Cookware Set,Home and Kitchen,West,3,110.00,0.00,Completed
+876,2025-08-08,43,Bed Frame,Furniture,North,4,350.00,0.00,Completed
+877,2025-06-21,90,Dumbbell Set,Sports and Outdoors,West,5,80.00,40.00,Completed
+878,2025-05-18,137,Shirt,Clothing,East,1,30.00,,Cancelled
+879,2025-07-23,34,Backpack,Sports and Outdoors,West,3,45.00,0.00,Completed
+880,2025-11-15,81,Mouse,Electronics,East,5,25.00,0.00,Completed
+881,2025-04-26,128,Dinnerware Set,Home and Kitchen,South,3,55.00,16.50,Completed
+882,2025-02-17,25,Cookware Set,Home and Kitchen,East,4,110.00,44.00,Completed
+883,2025-07-19,72,Sneakers,Clothing,South,3,75.00,0.00,Completed
+884,2025-06-24,119,Chair,Furniture,North,2,120.00,,Completed
+885,2025-04-17,16,Backpack,Sports and Outdoors,South,2,45.00,,Completed
+886,2025-01-19,63,Chair,Furniture,North,5,120.00,90.00,Completed
+887,2025-03-23,110,Backpack,Sports and Outdoors,West,3,45.00,0.00,Completed
+888,2025-06-23,7,Water Bottle,Sports and Outdoors,North,3,20.00,0.00,Completed
+889,2025-08-23,54,Cookware Set,Home and Kitchen,West,4,110.00,0.00,Completed
+890,2025-05-09,101,Blender,Home and Kitchen,East,3,65.00,29.25,Completed
+891,2025-08-16,148,Bookshelf,Furniture,South,4,150.00,,Completed
+892,2025-09-13,45,Chair,Furniture,East,2,120.00,0.00,Completed
+893,2025-02-15,92,Keyboard,Electronics,South,5,45.00,0.00,Completed
+894,2025-04-21,139,Mouse,Electronics,North,3,25.00,15.00,Completed
+895,2025-08-23,36,Dinnerware Set,Home and Kitchen,South,4,55.00,22.00,Completed
+896,2025-08-03,83,Cookware Set,Home and Kitchen,North,3,110.00,0.00,Completed
+897,2025-06-20,130,Bed Frame,Furniture,West,3,350.00,0.00,Completed
+898,2025-10-25,27,Backpack,Sports and Outdoors,North,3,45.00,0.00,Cancelled
+899,2025-01-05,74,Shirt,Clothing,West,4,30.00,,Completed
+900,2025-11-13,121,Backpack,Sports and Outdoors,East,4,45.00,0.00,Completed
+901,2025-06-22,18,Blender,Home and Kitchen,West,4,65.00,39.00,Cancelled
+902,2025-02-16,65,Bookshelf,Furniture,East,4,150.00,0.00,Completed
+903,2025-07-13,112,Blender,Home and Kitchen,South,4,65.00,13.00,Completed
+904,2025-02-06,9,Monitor,Electronics,East,3,220.00,132.00,Completed
+905,2025-12-13,56,Mouse,Electronics,South,4,25.00,10.00,Completed
+906,2025-08-29,103,Bed Frame,Furniture,North,2,350.00,0.00,Completed
+907,2025-09-10,150,Cookware Set,Home and Kitchen,West,5,110.00,0.00,Completed
+908,2025-08-18,47,Shirt,Clothing,North,4,30.00,0.00,Completed
+909,2025-04-25,94,Jacket,Clothing,West,3,90.00,,Completed
+910,2025-05-17,141,Bed Frame,Furniture,East,1,350.00,70.00,Completed
+911,2025-09-08,38,Mouse,Electronics,West,3,25.00,15.00,Completed
+912,2025-09-27,85,Water Bottle,Sports and Outdoors,East,2,20.00,4.00,Cancelled
+913,2025-09-01,132,Desk,Furniture,South,3,250.00,75.00,Completed
+914,2025-04-06,29,Bookshelf,Furniture,East,2,150.00,0.00,Completed
+915,2025-02-13,76,Chair,Furniture,South,2,120.00,0.00,Completed
+916,2025-04-21,123,Keyboard,Electronics,North,5,45.00,33.75,Completed
+917,2025-03-01,20,Shirt,Clothing,South,1,30.00,0.00,Completed
+918,2025-04-11,67,Jeans,Clothing,North,4,50.00,0.00,Completed
+919,2025-06-19,114,Dinnerware Set,Home and Kitchen,West,3,55.00,16.50,Completed
+920,2025-04-30,11,Shirt,Clothing,North,3,30.00,,Completed
+921,2025-08-09,58,Backpack,Sports and Outdoors,West,2,45.00,0.00,Completed
+922,2025-12-26,105,Shirt,Clothing,East,5,30.00,,Cancelled
+923,2025-09-18,2,Jacket,Clothing,West,1,90.00,13.50,Cancelled
+924,2025-01-17,49,Cookware Set,Home and Kitchen,East,1,110.00,11.00,Completed
+925,2025-07-23,96,Water Bottle,Sports and Outdoors,South,2,20.00,8.00,Completed
+926,2025-07-18,143,Dumbbell Set,Sports and Outdoors,North,2,80.00,0.00,Completed
+927,2025-11-29,40,Bed Frame,Furniture,South,5,350.00,350.00,Completed
+928,2025-01-01,87,Bookshelf,Furniture,North,2,150.00,0.00,Completed
+929,2025-10-11,134,Blender,Home and Kitchen,West,1,65.00,,Completed
+930,2025-10-04,31,Dumbbell Set,Sports and Outdoors,North,2,80.00,0.00,Completed
+931,2025-02-20,78,Sneakers,Clothing,West,3,75.00,0.00,Cancelled
+932,2025-05-04,125,Mouse,Electronics,East,4,25.00,0.00,Completed
+933,2025-05-09,22,Bed Frame,Furniture,West,3,350.00,105.00,Cancelled
+934,2025-02-17,69,Yoga Mat,Sports and Outdoors,East,2,30.00,3.00,Completed
+935,2025-01-18,116,Bookshelf,Furniture,South,2,150.00,45.00,Completed
+936,2025-12-06,13,Blender,Home and Kitchen,East,1,65.00,0.00,Completed
+937,2025-11-19,60,Bookshelf,Furniture,South,4,150.00,30.00,Completed
+938,2025-12-03,107,Sneakers,Clothing,North,2,75.00,30.00,Completed
+939,2025-05-30,4,Jeans,Clothing,South,2,50.00,0.00,Completed
+940,2025-02-04,51,Backpack,Sports and Outdoors,North,2,45.00,,Completed
+941,2025-04-23,98,Shirt,Clothing,West,5,30.00,,Completed
+942,2025-08-06,145,Keyboard,Electronics,East,2,45.00,4.50,Completed
+943,2025-05-23,42,Blender,Home and Kitchen,West,4,65.00,0.00,Completed
+944,2025-11-16,89,Sneakers,Clothing,East,4,75.00,0.00,Completed
+945,2025-12-01,136,Cookware Set,Home and Kitchen,South,3,110.00,33.00,Completed
+946,2025-03-10,33,Monitor,Electronics,East,5,220.00,0.00,Completed
+947,2025-01-11,80,Desk,Furniture,South,5,250.00,0.00,Completed
+948,2025-05-29,127,Chair,Furniture,North,2,120.00,,Completed
+949,2025-02-04,24,Bookshelf,Furniture,South,5,150.00,37.50,Cancelled
+950,2025-01-04,71,Dinnerware Set,Home and Kitchen,North,3,55.00,33.00,Completed
+951,2025-12-06,118,Desk,Furniture,West,3,250.00,0.00,Completed
+952,2025-10-19,15,Bed Frame,Furniture,North,1,350.00,35.00,Completed
+953,2025-02-13,62,Dumbbell Set,Sports and Outdoors,West,4,80.00,0.00,Completed
+954,2025-10-28,109,Jacket,Clothing,East,5,90.00,0.00,Completed
+955,2025-11-15,6,Blender,Home and Kitchen,West,3,65.00,29.25,Completed
+956,2025-01-17,53,Keyboard,Electronics,East,1,45.00,,Cancelled
+957,2025-09-18,100,Chair,Furniture,South,4,120.00,72.00,Completed
+958,2025-11-03,147,Mouse,Electronics,North,4,25.00,0.00,Completed
+959,2025-01-12,44,Bed Frame,Furniture,South,2,350.00,70.00,Completed
+960,2025-07-09,91,Shirt,Clothing,North,5,30.00,,Completed
+961,2025-06-09,138,Bookshelf,Furniture,West,3,150.00,,Completed
+962,2025-01-01,35,Blender,Home and Kitchen,North,2,65.00,0.00,Completed
+963,2025-02-02,82,Bookshelf,Furniture,West,4,150.00,0.00,Completed
+964,2025-01-05,129,Cookware Set,Home and Kitchen,East,1,110.00,0.00,Cancelled
+965,2025-05-16,26,Bed Frame,Furniture,West,3,350.00,0.00,Completed
+966,2025-05-15,73,Cookware Set,Home and Kitchen,East,3,110.00,33.00,Completed
+967,2025-11-21,120,Dinnerware Set,Home and Kitchen,South,5,55.00,0.00,Completed
+968,2025-09-29,17,Keyboard,Electronics,East,4,45.00,,Completed
+969,2025-07-22,64,Laptop,Electronics,South,3,800.00,0.00,Completed
+970,2025-05-11,111,Desk,Furniture,North,3,250.00,0.00,Completed
+971,2025-05-19,8,Bed Frame,Furniture,South,3,350.00,0.00,Completed
+972,2025-12-12,55,Dumbbell Set,Sports and Outdoors,North,2,80.00,0.00,Cancelled
+973,2025-04-27,102,Dinnerware Set,Home and Kitchen,West,2,55.00,22.00,Completed
+974,2025-11-19,149,Blender,Home and Kitchen,East,4,65.00,0.00,Completed
+975,2025-08-25,46,Jacket,Clothing,West,5,90.00,0.00,Completed
+976,2025-12-20,93,Blender,Home and Kitchen,East,5,65.00,0.00,Completed
+977,2025-01-28,140,Backpack,Sports and Outdoors,South,2,45.00,13.50,Completed
+978,2025-06-14,37,Monitor,Electronics,East,1,220.00,0.00,Completed
+979,2025-12-22,84,Cookware Set,Home and Kitchen,South,1,110.00,11.00,Completed
+980,2025-11-06,131,Jacket,Clothing,North,4,90.00,,Completed
+981,2025-03-13,28,Shirt,Clothing,South,3,30.00,4.50,Completed
+982,2025-08-21,75,Keyboard,Electronics,North,1,45.00,0.00,Completed
+983,2025-02-04,122,Shirt,Clothing,West,1,30.00,,Completed
+984,2025-09-07,19,Sneakers,Clothing,North,4,75.00,0.00,Completed
+985,2025-06-24,66,Jeans,Clothing,West,5,50.00,25.00,Completed
+986,2025-03-28,113,Dinnerware Set,Home and Kitchen,East,1,55.00,0.00,Completed
+987,2025-07-12,10,Dumbbell Set,Sports and Outdoors,West,5,80.00,0.00,Completed
+988,2025-09-24,57,Shirt,Clothing,East,3,30.00,,Completed
+989,2025-05-12,104,Jacket,Clothing,South,2,90.00,,Cancelled
+990,2025-04-17,1,Dinnerware Set,Home and Kitchen,East,5,55.00,0.00,Completed
+991,2025-07-20,48,Jeans,Clothing,South,2,50.00,10.00,Completed
+992,2025-05-09,95,Bed Frame,Furniture,North,3,350.00,0.00,Completed
+993,2025-07-16,142,Jeans,Clothing,West,5,50.00,0.00,Completed
+994,2025-05-13,39,Coffee Maker,Home and Kitchen,North,1,85.00,0.00,Cancelled
+995,2025-12-18,86,Yoga Mat,Sports and Outdoors,West,5,30.00,0.00,Completed
+996,2025-10-23,133,Jacket,Clothing,East,1,90.00,4.50,Completed
+997,2025-09-22,30,Yoga Mat,Sports and Outdoors,West,2,30.00,3.00,Completed
+998,2025-06-10,77,Cookware Set,Home and Kitchen,East,4,110.00,0.00,Cancelled
+999,2025-05-16,124,Monitor,Electronics,South,2,220.00,44.00,Completed
+1000,2025-05-13,21,Dumbbell Set,Sports and Outdoors,East,2,80.00,,Cancelled
