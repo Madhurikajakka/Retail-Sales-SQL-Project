@@ -1,6 +1,6 @@
-# Retail Sales and Revenue Analysis
+# Retail Sales and Revenue Analysis | SQL & Power BI
 
-An SQL portfolio project by Madhurika Jakka.
+An end-to-end Data Analytics portfolio project by Madhurika Jakka using SQL and Power BI.
 
 ## Objective
 Analyze retail order data to validate data quality, measure sales performance, identify leading categories and products, and examine customer spending and monthly trends.
@@ -87,3 +87,41 @@ Aggregation, conditional aggregation, filtering, date functions, NULL handling, 
 
 ## Limitations
 The generated dataset is for practice. Its patterns are not evidence of actual retail performance, customer behavior, profitability, or business impact. No cost or profit data are included. The source table's primary key prevents duplicate order IDs, so the duplicate query demonstrates a validation technique rather than repairing observed duplicates.
+
+## Power BI Dashboard
+
+Developed an interactive Power BI report using a
+synthetic retail sales dataset containing 1,000 orders.
+
+### Tools and Skills
+- SQL
+- Power BI Desktop
+- Power Query (ETL and data cleaning)
+- DAX calculations
+- Data modeling and time intelligence
+- Interactive data visualization
+- Business analysis and reporting
+
+### Dashboard Features
+- Six KPI cards
+- Monthly revenue trend analysis
+- Revenue analysis by region and category
+- Top 5 products by net revenue
+- Order status distribution
+- Interactive region, category and date slicers
+- Business insights and recommendations
+
+### Key Findings
+- Total Net Revenue: $345,230
+- Total Orders: 1,000
+- Unique Customers: 150
+- Completed Orders: 873
+- Cancellation Rate: 12.7%
+- Average Order Value: $395.45
+- Total Units Sold: 2,673
+- Highest-performing Category: Electronics
+- Highest-performing Region: North
+
+### Dashboard Preview
+
+![Retail Sales Dashboard](Retail_Sales_Dashboard.png)
